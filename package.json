@@ -1,0 +1,20 @@
+{
+  "name": "game",
+  "version": "1.0.0",
+  "description": "Drag racing prototype game",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && npx http-server . -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "typescript": "^6.0.2"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
